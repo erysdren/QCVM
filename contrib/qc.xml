@@ -103,6 +103,9 @@
       <item>nosave</item>
       <item>virtual</item>
       <item>nonvirtual</item>
+      <item>extern</item>
+      <item>this</item>
+      <item>self</item>
     </list>
 
     <list name="types">
