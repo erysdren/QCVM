@@ -45,13 +45,11 @@ struct ProgsFunction {
 };
 
 struct ProgsStatement {
-	if (header.version == ProgsVersion::FTE) {
-		if (header.secondary_version == ProgsSecondaryVersion::FTE32) {
-			u32 opcode;
-			u32 a;
-			u32 b;
-			u32 c;
-		}
+	if (header.version == ProgsVersion::FTE && header.secondary_version == ProgsSecondaryVersion::FTE32) {
+		u32 opcode;
+		u32 a;
+		u32 b;
+		u32 c;
 	} else {
 		if (header.version == ProgsVersion::QTEST) {
 			u32 line;
@@ -64,12 +62,10 @@ struct ProgsStatement {
 };
 
 struct ProgsDef {
-	if (header.version == ProgsVersion::FTE) {
-		if (header.secondary_version == ProgsSecondaryVersion::FTE32) {
-			u32 type;
-			u32 ofs;
-			u32 ofs_name;
-		}
+	if (header.version == ProgsVersion::FTE && header.secondary_version == ProgsSecondaryVersion::FTE32) {
+		u32 type;
+		u32 ofs;
+		u32 ofs_name;
 	} else if (header.version == ProgsVersion::QTEST) {
 		u32 type;
 		u32 ofs_name;
